@@ -1,0 +1,29 @@
+# Hyper Front Offline - Nintendo Switch (deko3d) Config
+# Author: Banh Mi | Version: 1.0
+# Logs are written to: sdmc:/switch/Hyper-Front-nx/logs/
+
+debug=0
+force_debug_logs=0
+log_gl=0
+log_jni=0
+dump_shaders=0
+perf_hud=0
+perf_csv=0
+
+res_handheld=960x540
+res_docked=1280x720
+fps_cap=30
+
+# 0=stock, 1=safe (CPU 1224 / HH GPU 460.8 / RAM stock), 2=high
+safe_clocks=1
+oc_mode=1
+
+# Startup splash screen (startup.png) duration in seconds
+splash_seconds=4
+splash_skip=0
+
+enable_audio=1
+enable_video=0
+
+# Language: vi (Tieng Viet), en (English), leave empty to prompt on startup
+language=

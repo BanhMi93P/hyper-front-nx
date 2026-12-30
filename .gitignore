@@ -1,0 +1,48 @@
+# Copyrighted game binaries, APKs, OBBs, assets, and shader packs
+*.apk
+*.obb
+*.obb.png
+*.pak
+*.so
+*.dkpack
+*.dkcache
+
+# Build outputs, debug logs, saves, caches, and archives
+*.nro
+*.elf
+*.nacp
+*.map
+*.o
+*.d
+*.m38
+*.pyc
+*.pyo
+*.log
+*.csv
+*.sav
+*.bin
+*.zip
+*.7z
+*.rar
+
+# Local workspace folders (never commit)
+/data/
+/backup/
+/BM/
+/temp/
+/.tmp/
+/release/
+__pycache__/
+
+# Local root media / notes (resources/ keeps icon_256.jpg & startup.png for Makefile)
+/icon.png
+/startup.png
+/hướng dẫn android.txt
+
+# Allow only Switch port config and patched Python scripts under switch/Hyper-Front-nx/
+/switch/Hyper-Front-nx/*
+!switch/Hyper-Front-nx/config.txt
+!switch/Hyper-Front-nx/files/
+/switch/Hyper-Front-nx/files/*
+!switch/Hyper-Front-nx/files/zuzong_runtime.py
+!switch/Hyper-Front-nx/files/zuzong_offline.py
