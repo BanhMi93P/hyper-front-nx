@@ -14,9 +14,9 @@
 - **Crash-Only Release Logging** (`force_debug_logs=0` by default; `logs/crash.log` always writes on crash).
 
 ### Release Assets
-- `Hyper-Front-nx-v1.0.zip` — `Hyper-Front-nx.nro`, `config.txt`, Switch-patched `files/zuzong_runtime.py` & `files/zuzong_offline.py`, and `README.md` (extract directly to `sdmc:/` and overwrite Android `zuzong_runtime.py` / `zuzong_offline.py`).
+- `Hyper-Front-nx-v1.0.zip` — all-in-one Switch package: `Hyper-Front-nx.nro`, **`shaders.dkpack`**, `config.txt`, Switch-patched `files/zuzong_runtime.py` & `files/zuzong_offline.py`, and `README.md` (extract directly to `sdmc:/` and overwrite Android `zuzong_runtime.py` / `zuzong_offline.py`).
 - `Hyper-Front-nx.nro` — standalone Switch homebrew executable.
-- `shaders.dkpack` — precompiled Tegra X1 Maxwell `DKPK v4` shader pack (place at `sdmc:/switch/Hyper-Front-nx/shaders.dkpack`).
+- `shaders.dkpack` — standalone precompiled Tegra X1 Maxwell `DKPK v4` shader pack (already bundled inside `Hyper-Front-nx-v1.0.zip`).
 - `SHA256SUMS.txt` — SHA-256 verification checksums.
 
 ### Quick Controls (Hướng dẫn nút nhanh)

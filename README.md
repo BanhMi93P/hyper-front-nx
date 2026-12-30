@@ -56,8 +56,8 @@ Copy these items from your Android installation (or fetch via `tools/download_da
 
 ### Step C — Install the Switch Release & Shader Pack
 Download from [GitHub Releases](https://github.com/BanhMi93P/hyper-front-nx/releases):
-1. Extract **`Hyper-Front-nx-v1.0.zip`** directly to **`sdmc:/`** (**Overwrite / Replace** when prompted). This installs `Hyper-Front-nx.nro`, `config.txt`, and the Switch-patched **`files/zuzong_runtime.py`** + **`files/zuzong_offline.py`**.
-2. Place **`shaders.dkpack`** into **`sdmc:/switch/Hyper-Front-nx/shaders.dkpack`** (or compile your own via `python tools/build_hf_dksh_pack.py` + `devkitPro uam`).
+1. Extract **`Hyper-Front-nx-v1.0.zip`** directly to **`sdmc:/`** (**Overwrite / Replace** when prompted). This installs `Hyper-Front-nx.nro`, **`shaders.dkpack`**, `config.txt`, and the Switch-patched **`files/zuzong_runtime.py`** + **`files/zuzong_offline.py`** in one step.
+2. *(Standalone downloads `Hyper-Front-nx.nro` and `shaders.dkpack` are also attached on the Release page if you only need to update one file; or compile your own `shaders.dkpack` via `python tools/build_hf_dksh_pack.py` + `devkitPro uam`.)*
 
 > **Important:** Always keep the Release versions of **`zuzong_runtime.py`** and **`zuzong_offline.py`** (do not overwrite them with the unmodified Android copies, which lack the Switch `X`/`+`/`-` button bridge, `config.txt` language sync, and Switch memory optimizations).
 
